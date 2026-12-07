@@ -1,6 +1,6 @@
 {
-  "version": "1.9.10",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.10.exe",
-  "sha256": "0fc26d6e4cab88926e736aea29ce323bbcc00a50237b52e12df5173f80a35e59",
-  "notes": "- Add the FTIR SO2 test type\n- Accept metric permit limits (g/GJ HHV, g/kW-hr, kg/hr, g/s, tonne/yr, tonne/day) and show the Runs tab's flows in m3/hr on a metric test\n- Match each CONO direct phase to its bottle by CO alone and score NO and propane against that bottle"
+  "version": "1.9.11",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.11.exe",
+  "sha256": "3b5e28c8988dfc789da4a6d2d0c2b903c6ba5663c60e7fbb153a40dc708f1876",
+  "notes": "- Follow Windows' light or dark mode, in colors taken from the app icon's navy\n- Outline the current phase's row instead of filling it so its pass and fail colours stay readable, and show a clicked cell in grey\n- Make pass, warning and fail colours easier to read on the sheets in both modes\n- Remove the program folder on uninstall and tick the desktop shortcut by default"
 }
