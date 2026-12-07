@@ -1,6 +1,6 @@
 {
-  "version": "1.9.11",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.11.exe",
-  "sha256": "3b5e28c8988dfc789da4a6d2d0c2b903c6ba5663c60e7fbb153a40dc708f1876",
+  "version": "1.9.12",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.12.exe",
+  "sha256": "3a0912b36d82d88d68dca619643bbe4d5114a4565fc3ac90d0f75117fe1a6880",
   "notes": "- Follow Windows' light or dark mode, in colors taken from the app icon's navy\n- Outline the current phase's row instead of filling it so its pass and fail colours stay readable, and show a clicked cell in grey\n- Make pass, warning and fail colours easier to read on the sheets in both modes\n- Remove the program folder on uninstall and tick the desktop shortcut by default"
 }
