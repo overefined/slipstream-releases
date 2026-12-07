@@ -1,6 +1,6 @@
 {
-  "version": "1.6.8",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/analyzer_logger/installer-1.6.8.exe",
-  "sha256": "eb79633428fd2ba520f51dec5f1dec1fc641c50114c604385f8bd3decc4c204d",
-  "notes": "- Apply a typed log folder on Enter or leaving the box, instead of making a folder per keystroke\n- Refuse a calibration Expected value that isn't a number before recording the point\n- Show a calibration point as \"0.00 % at 2.000 V\"\n- Make + zoom the plots in and - zoom them out, on the main window and the Calibrate window\n- Blank a serial panel's State when its port stops"
+  "version": "1.6.9",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/analyzer_logger/installer-1.6.9.exe",
+  "sha256": "616b1d9a81c26a80fb268921dcba8628dba2a1e94a95aa1765549a6d480bc379",
+  "notes": "- Follow Windows' light or dark mode, in the same colors as the frontend\n- Draw the plot's traces and safe band in the theme's colours\n- Remove the program folder on uninstall and tick the desktop shortcut by default"
 }
