@@ -1,6 +1,6 @@
 {
-  "version": "1.9.12",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.12.exe",
-  "sha256": "3a0912b36d82d88d68dca619643bbe4d5114a4565fc3ac90d0f75117fe1a6880",
-  "notes": "- Follow Windows' light or dark mode, in colors taken from the app icon's navy\n- Outline the current phase's row instead of filling it so its pass and fail colours stay readable, and show a clicked cell in grey\n- Make pass, warning and fail colours easier to read on the sheets in both modes\n- Remove the program folder on uninstall and tick the desktop shortcut by default"
+  "version": "1.9.13",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.13.exe",
+  "sha256": "2e8b6a18eba24db5e83fd830f7328f97e59c63e4f0d3e4260fb9804699332e3a",
+  "notes": "- Score the THC mid calibrations on a lean line from Zero1 and show THC's zero on Zero1\n- Recompute everything a redone phase or an edited cylinder affects, so no stale result is left behind"
 }
