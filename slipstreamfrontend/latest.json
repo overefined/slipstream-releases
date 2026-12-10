@@ -1,6 +1,6 @@
 {
-  "version": "1.9.13",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.13.exe",
-  "sha256": "2e8b6a18eba24db5e83fd830f7328f97e59c63e4f0d3e4260fb9804699332e3a",
-  "notes": "- Score the THC mid calibrations on a lean line from Zero1 and show THC's zero on Zero1\n- Recompute everything a redone phase or an edited cylinder affects, so no stale result is left behind"
+  "version": "1.9.14",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.14.exe",
+  "sha256": "77e7e88370dd50f4979a6101ad556eeafea877b7cc9ca9f6791bacc2768f54d5",
+  "notes": "- Zero THC on Zero1, the system nitrogen it is read through, instead of CalLow, and judge it against 2.5% of its High\n- Show O2's and THC's zero calibration error (% of span) as the report scores it"
 }
