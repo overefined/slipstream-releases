@@ -1,6 +1,6 @@
 {
-  "version": "1.9.14",
-  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.14.exe",
-  "sha256": "77e7e88370dd50f4979a6101ad556eeafea877b7cc9ca9f6791bacc2768f54d5",
-  "notes": "- Zero THC on Zero1, the system nitrogen it is read through, instead of CalLow, and judge it against 2.5% of its High\n- Show O2's and THC's zero calibration error (% of span) as the report scores it"
+  "version": "1.9.15",
+  "url": "https://raw.githubusercontent.com/overefined/slipstream-releases/master/slipstreamfrontend/installer-1.9.15.exe",
+  "sha256": "d234ac2e1bfe49698c62722d9370ee4d81ecfdf6834680e9539cb6fe023cf84f",
+  "notes": "- Show the Start/End Revert menu in the theme's colours, with no submenu\n- Add the QA/QC column a later row brings\n- Change NATIVE_SF6_MAX_PPM to 0.05 ppm\n- Add Ethylene NH3 SF6 as a cylinder gas name and update the cylinder values"
 }
